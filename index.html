@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <title>Q3 Skills Test</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand">(:</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mynavbar">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link">Fare Matrix</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link">Schedule</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link">Help</a>
+                    </li>
+                </ul>
+                <form class="d-flex">
+                    <button class="btn btn-primary" type="button">Book Now</button>
+                    <button class="btn btn-primary" type="button">Create Account</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+<style>
+* {
+  box-sizing: border-box;
+}
+.column {
+  float: left;
+  width: 50%;
+  padding: 10px;
+  height: 999px; 
+}
+
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+@media screen and (max-width: 600px) {
+  .column {
+    width: 100%;
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="row">
+  <div class="column" style="background-color:#7dafd6;">
+    <img src="https://chat.google.com/u/0/api/get_attachment_url?url_type=FIFE_URL&content_type=image%2Fpng&attachment_token=AOo0EEWlc7DvVN3Dm67PoyOq5yvo5cdWrGaJyUe4tfMa6pXHP85LTbXWXQxttbpDnN7YdlUneZOxRoDn7F0EQqDSCLYKdbvPBZDQAqn6YTThuWD4Q0%2Fq%2Fao5cnyqL4wnTbMqE%2BKDCIk4UXIweqHqQAQX8AAJtxwY8a3IS6hvZpQT4YvwUV4L49DamzgZK29BRJqMdz3nfoWBRxTkWWKFgnhhrnrlwnwbZhdW24XrZg7uNO0YTQGLy3FJXp77FkjUTMHlwcFxdoL2w2DuWCugkPyd65JPUQ4VAFWIIoY%2FHEuut6F%2BGH%2FVM19%2FoJQMoB4KOEf5GB%2F34TOHSAP6WyFJG%2BhVxqYsbwbx8WHX1FBD1qoJvlrvuzwnkCTn6brr1D8%2FwWgx1ef6zECwepfkZmihmYn7WhvvJJkTbpTOnF929Gs9c9Tdke18pmHJ5cEMdfgDlQxjkVJbXfLQYW1nn%2FyjoLUzbVBVwwfVjdcCP8HpSAZuMLbWY%2F1UoPTD0RGThkg4qzsNCYsL9vcAI%2F7ztmxCDzhEmej9J0b8sw8j1Ay23TwmW970YJnaKiGkYjhdl%2B%2BHZ1BP0mRhhFy9%2FR4ZhlutwBns6UrHP4Aq%2Bkgen%2FkDNZ0B1Q1YHHU%3D&allow_caching=true&sz=w512-k">
+    <input type="text" placeholder="choose file"><br>
+        <form class="d-flex">
+                    <button class="btn btn-primary" type="button">Upload Photo</button>
+  </div>
+  <div class="column" style="background-color:#7dafd6;">
+    <h2>Registration</h2>
+    <p>Please fill out all required fields in the registration form with accurate information. Once completed, review your details and click submit to finish your registration</p>
+    <p>Enter your name</p>
+        <input type="text" placeholder="enter your name"><br>
+        <p>Enter your age</p>
+        <input type="number" placeholder="enter your age"><br>
+        <p>Enter your Email</p>
+        <input type="text" placeholder="enter your email"><br>
+        <p>Enter your Contact Number</p>
+        <input type="number" placeholder="enter your contact number"><br>
+        <p>Enter your Username</p>
+        <input type="text" placeholder="enter your username"><br>
+        <p>Enter your Password</p>
+        <input type="number" placeholder="enter your password"><br>
+        <input type="checkbox"><label>I accept the Terms of Use and Private Policy</label>
+        <form class="d-flex">
+                    <button class="btn btn-primary" type="button">Create my Account</button>
+                    <button class="btn btn-primary" type="button">Cancel</button>
+                </form>
+  </div>
+</div>
